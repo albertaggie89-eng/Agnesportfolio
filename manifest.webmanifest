@@ -1,0 +1,14 @@
+{
+  "icons": [
+    {
+      "src": "img/butterfly-192.png",
+      "type": "image/png",
+      "sizes": "2.68x2.67"
+    },
+    {
+      "src": "img/butterfly-512.png",
+      "type": "image/png",
+      "sizes": "7.11x7.08"
+    }
+  ]
+}

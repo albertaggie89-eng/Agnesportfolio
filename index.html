@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="My personal portfolio website" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="img/butterfly.png" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="queries.css" />
+
+    <script defer src="script.js"></script>
+    <title>Agnes' Portfolio</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo-container">
+        <a href="#" class="logo"><span>Ag</span>nes</a
+        ><svg
+          class="icon"
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="icon icon-tabler icons-tabler-outline icon-tabler-butterfly"
+        >
+          <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+          <path
+            d="M12 18.176a3 3 0 1 1 -4.953 -2.449l-.025 .023a4.502 4.502 0 0 1 1.483 -8.75c1.414 0 2.675 .652 3.5 1.671a4.5 4.5 0 1 1 4.983 7.079a3 3 0 1 1 -4.983 2.25z"
+          />
+          <path d="M12 19v-10" />
+          <path d="M9 3l3 2l3 -2" />
+        </svg>
+      </div>
+
+      <nav class="main-nav">
+        <ul class="main-nav-list">
+          <li><a class="main-nav-link" href="#portfolio">Portfolio</a></li>
+          <li><a class="main-nav-link" href="#about-me">About Me</a></li>
+          <li><a class="main-nav-link" href="#projects">Projects</a></li>
+          <li><a class="main-nav-link" href="#form">Contact me</a></li>
+        </ul>
+      </nav>
+
+      <button class="btn-mobile-nav">
+        <ion-icon class="icon-mobile-nav" name="menu-outline"></ion-icon>
+        <ion-icon class="icon-mobile-nav" name="close-outline"></ion-icon>
+      </button>
+    </header>
+
+    <main>
+      <section class="section-hero" id="portfolio">
+        <div class="hero"></div>
+        <div class="hero-text-box">
+          <h1 class="heading-primary">I'm Agnes a Frontend Developer</h1>
+          <p class="hero-description">
+            I build fun or serious responsive websites for businesses,
+            <br />personal brands and
+            <span class="text">organizations</span>.<br /><span class="text"
+              >Contact Me and have your website</span
+            >
+            ready in no time.
+          </p>
+        </div>
+      </section>
+
+      <section class="about-me" id="about-me">
+        <h2 class="heading-about-me">About Me</h2>
+        <div class="container">
+          <div class="about-img">
+            <img src="img/composition-23.png" alt="about-me image." />
+          </div>
+          <p class="about-description">
+            My name is Agnes Albert Ekanem, <br />
+            I design and buid beautiful responsive websites. <br />
+            I have built a website for an NGO and a food delivery organization.
+            <br />
+            I enjoy solving difficult tasks, reading and playing chess.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-projects" id="projects">
+        <h2 class="heading-projects">Projects</h2>
+        <div class="grid-container">
+          <div class="images">
+            <img
+              class="project-img"
+              src="img/project-1-img.png"
+              alt="omnifood project image"
+            />
+            <a
+              href="https://albertaggie89-eng.github.io/omnifood/"
+              class="links"
+              >Omnifood project
+            </a>
+          </div>
+          <div class="images">
+            <img
+              class="project-img-two"
+              src="img/project-2.png"
+              alt="College Of Nursing project image"
+            />
+            <a
+              href="https://albertaggie89-eng.github.io/college-of-nursing2/"
+              class="links"
+              >College Of Nursing SUG Election Site</a
+            >
+          </div>
+          <div class="images">
+            <img
+              class="project-img"
+              src="img/project-3.png"
+              alt="AG furnitures image"
+            />
+            <a href="https://albertaggie89-eng.github.io/ag/" class="links"
+              >AG Furnitures</a
+            >
+          </div>
+          <div class="images">
+            <img
+              class="project-img-two"
+              src="img/project-4.png"
+              alt="Pride Garden Hotels image"
+            />
+            <a
+              href="https://albertaggie89-eng.github.io/prideGarden/"
+              class="links"
+              >Pride Garden</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-form" id="form">
+        <h2 class="contact-me">Contact Me</h2>
+        <form action="https://formspree.io/f/manlyzao" method="POST">
+          <div class="input-box">
+            <input type="text" name="Name" placeholder="Full Name" />
+            <input type="email" name="Email" placeholder="Email" />
+          </div>
+
+          <div class="input-box">
+            <input
+              type="number"
+              name="Phone Number"
+              placeholder="Phone Number"
+            />
+            <input type="subject" name="Subject" placeholder="Subject" />
+          </div>
+
+          <textarea
+            name="Message"
+            id=""
+            cols="30"
+            rows="10"
+            placeholder="Your Message"
+            class="textarea"
+          >
+          </textarea>
+          <input type="submit" value="Send Message" class="btn-1" />
+        </form>
+      </section>
+
+      <footer class="footer">
+        <div class="social">
+          <a href="https:facebook.com/Agnes Ekanem"
+            ><ion-icon name="logo-facebook"></ion-icon
+          ></a>
+          <a href="https:linkedin.com/Aggie Albert"
+            ><ion-icon name="logo-linkedin"></ion-icon
+          ></a>
+          <a href="https:twitter.com/AgIncognito"
+            ><ion-icon name="logo-twitter"></ion-icon
+          ></a>
+          <a href="https:instagram.com/obongawanagnes"
+            ><ion-icon name="logo-instagram"></ion-icon
+          ></a>
+        </div>
+
+        <ul class="list">
+          <li>
+            <a href="#about-me">FAQ</a>
+          </li>
+          <li>
+            <a href="#projects">Projects</a>
+          </li>
+          <li>
+            <a href="#about-me">About Me</a>
+          </li>
+          <li>
+            <a href="#form">Contact</a>
+          </li>
+          <li>
+            <a href="#form">Privacy Policy</a>
+          </li>
+        </ul>
+
+        <p class="copyright">
+          Copyright &copy; <span class="year">2025</span> Agnes | All Rights
+          Reserved
+        </p>
+      </footer>
+    </main>
+    <script>
+      document
+        .getElementById("myForm")
+        .addEventListener("submit", function (event) {
+          event.preventDefault();
+        });
+
+      const myForm = document.getElementById("myForm");
+      myForm.reset();
+    </script>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>

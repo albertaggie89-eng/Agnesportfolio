@@ -1,0 +1,201 @@
+@media (max-width: 88em) {
+  .grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 0.3fr);
+    grid-template-rows: repeat(2, 0.3fr);
+    padding: 10rem;
+    gap: 10rem;
+  }
+}
+
+@media (max-width: 75em) {
+  html {
+    font-size: 56.25%;
+  }
+}
+
+@media (max-width: 69em) {
+  .section-hero {
+    background-image: url("img/composition-19.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    width: 100%;
+    /* height: 500px; */
+    color: white;
+  }
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f8f9fa;
+    width: 100%;
+    height: 9.6rem;
+    padding: 0 4.6rem;
+  }
+
+  .btn-mobile-nav {
+    display: block;
+    z-index: 1000;
+  }
+
+  .main-nav {
+    background-color: rgba(255, 255, 255, 0.97);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    transform: translatex(100%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.5s ease-in;
+
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+  }
+
+  .nav-open .main-nav {
+    opacity: 1;
+    pointer-events: auto;
+    visibility: visible;
+    transform: translateX(0);
+  }
+
+  .nav-open .icon-mobile-nav[name="close-outline"] {
+    display: block;
+  }
+
+  .nav-open .icon-mobile-nav[name="menu-outline"] {
+    display: none;
+  }
+
+  .main-nav-list {
+    flex-direction: column;
+    gap: 4.8rem;
+  }
+
+  .main-nav-link:link,
+  .main-nav-link:visited {
+    font-size: 1.5rem;
+  }
+
+  .heading-primary {
+    font-size: 4rem;
+    font-weight: 500;
+    line-height: 1;
+    margin-top: 5rem;
+    margin-left: 2rem;
+    color: black;
+  }
+
+  .hero-description {
+    position: relative;
+    font-size: 2rem;
+    font-weight: 200;
+    margin-top: 2.5rem;
+    margin-left: 2rem;
+    line-height: 5.5rem;
+    z-index: 9999;
+    color: black;
+  }
+
+  .text {
+    color: rgba(255, 0, 0, 0.625);
+  }
+
+  .container {
+    display: block;
+  }
+
+  .about-img img {
+    width: 300px;
+    margin-left: 1.5rem;
+  }
+
+  .about-description {
+    margin-top: 4rem;
+  }
+
+  .grid-container {
+    padding: 3rem;
+    gap: 3rem;
+  }
+
+  .links {
+    display: block;
+    margin-bottom: 4rem;
+    font-size: 2rem;
+  }
+
+  .footer {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    padding: 40px 0;
+    background-color: skyblue;
+    margin-top: 10rem;
+  }
+}
+
+@media (max-width: 57em) {
+  .grid-container {
+    padding: 0;
+    display: block;
+  }
+
+  .project-img {
+    margin-left: 4rem;
+  }
+
+  .project-img-two {
+    margin-left: 4rem;
+  }
+}
+
+@media (max-width: 41em) {
+  html {
+    font-size: 40%;
+  }
+  .heading-primary {
+    font-size: 3.5rem;
+  }
+
+  .hero-description {
+    font-size: 2.5rem;
+    width: 300px;
+  }
+  .icon-mobile-nav {
+    margin-right: 3rem;
+  }
+  .icon {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .heading-about-me {
+    margin-bottom: 3.5rem;
+  }
+
+  .project-img {
+    margin-left: 2rem;
+  }
+  .project-img-two {
+    margin-left: 2rem;
+  }
+}
+
+@media (max-width: 32em) {
+  .heading-primary {
+    font-size: 3rem;
+  }
+
+  .hero-description {
+    font-size: 1.5rem;
+    width: 150px;
+  }
+}
